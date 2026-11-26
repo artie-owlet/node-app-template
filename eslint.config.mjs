@@ -136,6 +136,7 @@ export default defineConfig([
                 },
             ],
 
+            curly: ['error', 'all'],
             'no-console': 'error',
             'no-duplicate-imports': 'error',
         },
