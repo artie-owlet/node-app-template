@@ -67,21 +67,7 @@ export default defineConfig([
                 'error',
             ],
 
-            '@stylistic/array-bracket-newline': [
-                'error',
-                'consistent',
-            ],
-            '@stylistic/array-element-newline': [
-                'error',
-                {
-                    consistent: true,
-                    multiline: true,
-                },
-            ],
             '@stylistic/comma-dangle': ['error', 'always-multiline'],
-            '@stylistic/dot-location': ['error', 'property'],
-            '@stylistic/function-call-argument-newline': ['error', 'consistent'],
-            '@stylistic/function-paren-newline': ['error', 'multiline-arguments'],
             '@stylistic/indent-binary-ops': ['error', 4],
             '@stylistic/lines-between-class-members': 'off',
             '@stylistic/max-len': [
@@ -93,11 +79,10 @@ export default defineConfig([
             ],
             '@stylistic/multiline-comment-style': 'off',
             '@stylistic/multiline-ternary': 'off',
-            '@stylistic/object-curly-spacing': ['error', 'always'],
-            '@stylistic/object-property-newline': [
+            '@stylistic/newline-per-chained-call': [
                 'error',
                 {
-                    allowAllPropertiesOnSameLine: true,
+                    ignoreChainWithDepth: 3,
                 },
             ],
             '@stylistic/quotes': [
@@ -116,12 +101,6 @@ export default defineConfig([
                     asyncArrow: 'always',
                     named: 'never',
                     catch: 'never',
-                },
-            ],
-            '@stylistic/newline-per-chained-call': [
-                'error',
-                {
-                    ignoreChainWithDepth: 3,
                 },
             ],
 
