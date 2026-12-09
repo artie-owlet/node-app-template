@@ -25,7 +25,7 @@ export default defineConfig([
                 'error',
                 {
                     assertionStyle: 'angle-bracket',
-                    objectLiteralTypeAssertions: 'never',
+                    objectLiteralTypeAssertions: 'allow-as-parameter',
                 },
             ],
             '@typescript-eslint/consistent-type-imports': 'error',

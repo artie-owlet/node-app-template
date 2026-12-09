@@ -2,6 +2,6 @@
   "extends": "../tsconfig-base",
   "compilerOptions": {
     "noEmit": true,
-    "allowImportingTsExtensions": true
+    "types": ["node"]
   }
 }
