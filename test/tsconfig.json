@@ -1,7 +1,10 @@
 {
   "extends": "../tsconfig-base",
   "compilerOptions": {
-    "noEmit": true,
-    "types": ["node"]
-  }
+    "noEmit": true
+  },
+  "include": [
+    "./",
+    "./src"
+  ]
 }

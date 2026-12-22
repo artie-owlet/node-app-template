@@ -6,6 +6,7 @@
       "esnext"
     ],
     "moduleResolution": "nodenext",
+    "types": ["node"],
     "forceConsistentCasingInFileNames": true,
     "allowJs": true,
     "resolveJsonModule": true,
