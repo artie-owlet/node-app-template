@@ -1,5 +1,5 @@
 {
-    "$schema": "https://nodejs.org/dist/v26.15.0/docs/node-config-schema.json",
+    "$schema": "https://nodejs.org/dist/latest-v26.x/docs/node-config-schema.json",
     "nodeOptions": {
         "import": [
             "tsx"
@@ -9,8 +9,9 @@
         "test-reporter": "spec",
         "experimental-test-coverage": true,
         "test-coverage-include": [
-            "src/"
+            "src/**/*"
         ],
+        "test-coverage-include-all": true,
         "test-coverage-exclude": [
             "src/index.ts"
         ],
