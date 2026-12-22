@@ -125,12 +125,6 @@ export default defineConfig([
         ...tseslint.configs.disableTypeChecked,
     },
     {
-        ignores: [
-            '.pnp.cjs',
-            '.pnp.loader.mjs',
-        ],
-    },
-    {
         files: ['eslint.config.mjs'],
         languageOptions: {
             parserOptions: {
